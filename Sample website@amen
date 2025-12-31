@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Design Assignment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #eef2f5;
+        }
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0f172a;
+        }
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Web Design Assignment</h1>
+    <p>Course: Introduction to Web Development</p>
+</header>
+
+<section>
+    <div class="box">
+        <h2>Student Information</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <td>Amen Slai</td>
+            </tr>
+            <tr>
+                <th>Registration Number</th>
+                <td>CS/2025/001</td>
+            </tr>
+            <tr>
+                <th>Institution</th>
+                <td>__________ College</td>
+            </tr>
+            <tr>
+                <th>Lecturer</th>
+                <td>__________</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box">
+        <h2>Assignment Description</h2>
+        <p>
+            The purpose of this assignment is to demonstrate basic
+            knowledge of HTML and CSS by creating a simple, structured webpage.
+            The webpage includes student details, content sections, and basic styling.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Objectives</h2>
+        <ul>
+            <li>Understand HTML structure</li>
+            <li>Apply basic CSS styling</li>
+            <li>Create tables and lists</li>
+            <li>Design a responsive layout</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Technologies Used</h2>
+        <p>HTML, CSS</p>
+    </div>
+
+    <div class="box">
+        <h2>Conclusion</h2>
+        <p>
+            This assignment helped improve my understanding of
+            webpage layout and basic web design principles.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 | Web Design Assignment</p>
+</footer>
+
+</body>
+</html>
